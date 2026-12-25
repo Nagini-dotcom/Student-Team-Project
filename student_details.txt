@@ -1,0 +1,9 @@
+STUDENT DETAILS
+
+Student 1: Nagini
+Department: Artificial Intelligence and Machine Learning
+Project: Student Marks Management System
+
+Purpose:
+To maintain student information and demonstrate
+collaborative development using GitHub.
