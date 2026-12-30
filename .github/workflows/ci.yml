@@ -1,0 +1,24 @@
+name: Student Project CI
+
+on:
+  push:
+    branches:
+      - "**"
+
+jobs:
+  quality-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Check README
+        run: |
+          grep -q "^## Purpose" README.md
+          echo "README quality check passed!"
+
+      - name: Check Python File
+        run: |
+          python -m py_compile student_marks.py
+          echo "Python file check passed!"
